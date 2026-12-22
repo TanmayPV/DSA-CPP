@@ -1,1 +1,1 @@
-Not an armstrong number
+9 is the gcd
