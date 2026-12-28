@@ -2,14 +2,11 @@
 using namespace std;
 
 int main(){
-    int x,count=0;
-    cin>>x;
     int arr[5]={1,2,3,2,1};
+    int hash[13]={0};
     for(int i=0;i<5;i++){
-        if(arr[i]==x){
-            count++;
-        }
+        hash[arr[i]]+=1;
     }
-    cout<<count;
+    cout<<hash[1]<<" "<<hash[2]<<" "<<hash[3];
     return 0;
 }
